@@ -75,7 +75,7 @@ continueButton.addEventListener("click", () => {
 });
 
 
-
+,,
 
 const resourceLinks =
     document.querySelectorAll(".resource-card a");
