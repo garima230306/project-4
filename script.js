@@ -45,7 +45,7 @@ chatButton.addEventListener("click", () => {
 });
 
 
-,,,,,,
+,,,,,
 const explanationButtons =
     document.querySelectorAll(".explanation-options button");
 
