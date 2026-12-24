@@ -12,7 +12,7 @@ window.addEventListener("scroll", () => {
 });
 
 
-,,
+,
 
 const startButtons = document.querySelectorAll(".primary-btn, .white-btn");
 
