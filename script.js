@@ -19,7 +19,7 @@ const startButtons = document.querySelectorAll(".primary-btn, .white-btn");
 startButtons.forEach(button => {
 
     button.addEventListener("click", () => {
-,,
+,
         if (
             button.textContent.includes("Get Started") ||
             button.textContent.includes("Start")
